@@ -59,32 +59,32 @@
   "redirects": [
     {
       "source": "/go/smart-01",
-      "destination": "https://apiguinee.org/4/2ca7f9dde573343fcae7a043969b3441",
+      "destination": "https://apiguinee.org/4/1b9f6e72676efc6c912884269045740a",
       "permanent": false
     },
     {
       "source": "/go/smart-01/",
-      "destination": "https://apiguinee.org/4/2ca7f9dde573343fcae7a043969b3441",
+      "destination": "https://apiguinee.org/4/1b9f6e72676efc6c912884269045740a",
       "permanent": false
     },
     {
       "source": "/go/smart-02",
-      "destination": "https://apiguinee.org/4/2ca7f9dde573343fcae7a043969b3441",
+      "destination": "https://apiguinee.org/4/1b9f6e72676efc6c912884269045740a",
       "permanent": false
     },
     {
       "source": "/go/smart-02/",
-      "destination": "https://apiguinee.org/4/2ca7f9dde573343fcae7a043969b3441",
+      "destination": "https://apiguinee.org/4/1b9f6e72676efc6c912884269045740a",
       "permanent": false
     },
     {
       "source": "/go/smart-03",
-      "destination": "https://apiguinee.org/4/2ca7f9dde573343fcae7a043969b3441",
+      "destination": "https://apiguinee.org/4/1b9f6e72676efc6c912884269045740a",
       "permanent": false
     },
     {
       "source": "/go/smart-03/",
-      "destination": "https://apiguinee.org/4/2ca7f9dde573343fcae7a043969b3441",
+      "destination": "https://apiguinee.org/4/1b9f6e72676efc6c912884269045740a",
       "permanent": false
     },
     {
