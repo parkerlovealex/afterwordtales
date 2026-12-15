@@ -1,0 +1,212 @@
+{
+  "meet": [
+    {
+      "id": "meet-1",
+      "display_name": "Sofia",
+      "age": 27,
+      "city": "Lisbon",
+      "introduction": "Bookshop romantic who believes in slow evenings and long conversations.",
+      "link_slug": "meet-demo-1",
+      "sort_order": 0,
+      "status": "published"
+    },
+    {
+      "id": "meet-2",
+      "display_name": "Amara",
+      "age": 31,
+      "city": "London",
+      "introduction": "Gallery curator. Ask me about the painting I cannot stop thinking about.",
+      "link_slug": "meet-demo-2",
+      "sort_order": 1,
+      "status": "published"
+    },
+    {
+      "id": "meet-3",
+      "display_name": "Elena",
+      "age": 29,
+      "city": "Madrid",
+      "introduction": "Flamenco on Fridays, quiet museums on Sundays.",
+      "link_slug": "meet-demo-3",
+      "sort_order": 2,
+      "status": "published"
+    },
+    {
+      "id": "meet-4",
+      "display_name": "Priya",
+      "age": 26,
+      "city": "Mumbai",
+      "introduction": "Film editor who falls for good dialogue first.",
+      "link_slug": "meet-demo-4",
+      "sort_order": 3,
+      "status": "published"
+    },
+    {
+      "id": "meet-5",
+      "display_name": "Nadia",
+      "age": 33,
+      "city": "Dubai",
+      "introduction": "Architect. I design rooms; I am still designing my love story.",
+      "link_slug": "meet-demo-5",
+      "sort_order": 4,
+      "status": "published"
+    },
+    {
+      "id": "meet-6",
+      "display_name": "Clara",
+      "age": 28,
+      "city": "Paris",
+      "introduction": "Pastry chef — my love language is a warm croissant at midnight.",
+      "link_slug": "meet-demo-6",
+      "sort_order": 5,
+      "status": "published"
+    },
+    {
+      "id": "meet-7",
+      "display_name": "Yuki",
+      "age": 30,
+      "city": "Tokyo",
+      "introduction": "Jazz pianist looking for someone who listens between the notes.",
+      "link_slug": "meet-demo-7",
+      "sort_order": 6,
+      "status": "published"
+    },
+    {
+      "id": "meet-8",
+      "display_name": "Ingrid",
+      "age": 35,
+      "city": "Stockholm",
+      "introduction": "Sailor in summer, novelist in winter.",
+      "link_slug": "meet-demo-8",
+      "sort_order": 7,
+      "status": "published"
+    }
+  ],
+  "call": [
+    {
+      "id": "call-1",
+      "display_name": "Sofia",
+      "age": 27,
+      "city": "Lisbon",
+      "introduction": "Warm voice, unhurried conversation. Evenings are my favourite.",
+      "video": {
+        "link_slug": "call-demo-1-video",
+        "enabled": true
+      },
+      "voice": {
+        "link_slug": "call-demo-1-voice",
+        "enabled": true
+      },
+      "message": {
+        "link_slug": "call-demo-1-message",
+        "enabled": true
+      },
+      "sort_order": 0,
+      "status": "published"
+    },
+    {
+      "id": "call-2",
+      "display_name": "Amara",
+      "age": 31,
+      "city": "London",
+      "introduction": "Witty, calm, and a wonderful listener.",
+      "video": {
+        "link_slug": "call-demo-2-video",
+        "enabled": true
+      },
+      "voice": {
+        "link_slug": "call-demo-2-voice",
+        "enabled": true
+      },
+      "message": {
+        "link_slug": "call-demo-2-message",
+        "enabled": true
+      },
+      "sort_order": 1,
+      "status": "published"
+    },
+    {
+      "id": "call-3",
+      "display_name": "Elena",
+      "age": 29,
+      "city": "Madrid",
+      "introduction": "Stories, laughter, and a little mystery.",
+      "video": {
+        "link_slug": "call-demo-3-video",
+        "enabled": true
+      },
+      "voice": {
+        "link_slug": "call-demo-3-voice",
+        "enabled": true
+      },
+      "message": {
+        "link_slug": "call-demo-3-message",
+        "enabled": true
+      },
+      "sort_order": 2,
+      "status": "published"
+    },
+    {
+      "id": "call-4",
+      "display_name": "Priya",
+      "age": 26,
+      "city": "Mumbai",
+      "introduction": "Soft-spoken film lover; midnight calls welcome.",
+      "video": {
+        "link_slug": "call-demo-4-video",
+        "enabled": true
+      },
+      "voice": {
+        "link_slug": "call-demo-4-voice",
+        "enabled": true
+      },
+      "message": {
+        "link_slug": "call-demo-4-message",
+        "enabled": true
+      },
+      "sort_order": 3,
+      "status": "published"
+    },
+    {
+      "id": "call-5",
+      "display_name": "Nadia",
+      "age": 33,
+      "city": "Dubai",
+      "introduction": "Confident, kind, endlessly curious about people.",
+      "video": {
+        "link_slug": "call-demo-5-video",
+        "enabled": true
+      },
+      "voice": {
+        "link_slug": "call-demo-5-voice",
+        "enabled": true
+      },
+      "message": {
+        "link_slug": "call-demo-5-message",
+        "enabled": true
+      },
+      "sort_order": 4,
+      "status": "published"
+    },
+    {
+      "id": "call-6",
+      "display_name": "Clara",
+      "age": 28,
+      "city": "Paris",
+      "introduction": "French accent, Paris stories, zero rush.",
+      "video": {
+        "link_slug": "call-demo-6-video",
+        "enabled": true
+      },
+      "voice": {
+        "link_slug": "call-demo-6-voice",
+        "enabled": true
+      },
+      "message": {
+        "link_slug": "call-demo-6-message",
+        "enabled": true
+      },
+      "sort_order": 5,
+      "status": "published"
+    }
+  ]
+}

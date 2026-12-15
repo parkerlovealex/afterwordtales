@@ -1,0 +1,1 @@
+{"description":"AFTERWORD — static story site, no database. Edit content/ and data/, then deploy.","engines":{"node":">=18"},"name":"afterword","private":true,"scripts":{"build":"node build.mjs","serve":"node build.mjs && npx --yes serve dist"},"type":"module","version":"1.0.0"}

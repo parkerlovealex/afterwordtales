@@ -1,0 +1,705 @@
+{
+  "slots": [
+    {
+      "slot_key": "P01-TOP",
+      "page_type": "p01",
+      "format": "display",
+      "position": "top",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "P01-IN-01",
+      "page_type": "p01",
+      "format": "native",
+      "position": "after_section_1",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "P01-IN-02",
+      "page_type": "p01",
+      "format": "native",
+      "position": "after_section_2",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "P01-BOTTOM",
+      "page_type": "p01",
+      "format": "display",
+      "position": "bottom",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "P01-STICKY",
+      "page_type": "p01",
+      "format": "sticky",
+      "position": "viewport_bottom",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '20e02825cb5a473fe6d7b6834946c78e', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/20e02825cb5a473fe6d7b6834946c78e\"></script>"
+    },
+    {
+      "slot_key": "P02-TOP",
+      "page_type": "p02",
+      "format": "display",
+      "position": "top",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "P02-IN-01",
+      "page_type": "p02",
+      "format": "native",
+      "position": "after_section_1",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "P02-IN-02",
+      "page_type": "p02",
+      "format": "native",
+      "position": "after_section_2",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "P02-BOTTOM",
+      "page_type": "p02",
+      "format": "display",
+      "position": "bottom",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "P02-STICKY",
+      "page_type": "p02",
+      "format": "sticky",
+      "position": "viewport_bottom",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '20e02825cb5a473fe6d7b6834946c78e', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/20e02825cb5a473fe6d7b6834946c78e\"></script>"
+    },
+    {
+      "slot_key": "P03-TOP",
+      "page_type": "p03",
+      "format": "display",
+      "position": "top",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "P03-IN-01",
+      "page_type": "p03",
+      "format": "native",
+      "position": "after_section_1",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "P03-IN-02",
+      "page_type": "p03",
+      "format": "native",
+      "position": "after_section_2",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "P03-BOTTOM",
+      "page_type": "p03",
+      "format": "display",
+      "position": "bottom",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "P03-STICKY",
+      "page_type": "p03",
+      "format": "sticky",
+      "position": "viewport_bottom",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '20e02825cb5a473fe6d7b6834946c78e', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/20e02825cb5a473fe6d7b6834946c78e\"></script>"
+    },
+    {
+      "slot_key": "P04-TOP",
+      "page_type": "p04",
+      "format": "display",
+      "position": "top",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "P04-IN-01",
+      "page_type": "p04",
+      "format": "native",
+      "position": "after_section_1",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "P04-IN-02",
+      "page_type": "p04",
+      "format": "native",
+      "position": "after_section_2",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "P04-BOTTOM",
+      "page_type": "p04",
+      "format": "display",
+      "position": "bottom",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "P04-STICKY",
+      "page_type": "p04",
+      "format": "sticky",
+      "position": "viewport_bottom",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '20e02825cb5a473fe6d7b6834946c78e', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/20e02825cb5a473fe6d7b6834946c78e\"></script>"
+    },
+    {
+      "slot_key": "P05-TOP",
+      "page_type": "p05",
+      "format": "display",
+      "position": "top",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "P05-IN-01",
+      "page_type": "p05",
+      "format": "native",
+      "position": "after_section_1",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "P05-IN-02",
+      "page_type": "p05",
+      "format": "native",
+      "position": "after_section_2",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "P05-BOTTOM",
+      "page_type": "p05",
+      "format": "display",
+      "position": "bottom",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "P05-STICKY",
+      "page_type": "p05",
+      "format": "sticky",
+      "position": "viewport_bottom",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '20e02825cb5a473fe6d7b6834946c78e', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/20e02825cb5a473fe6d7b6834946c78e\"></script>"
+    },
+    {
+      "slot_key": "P06-TOP",
+      "page_type": "p06",
+      "format": "display",
+      "position": "top",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "P06-IN-01",
+      "page_type": "p06",
+      "format": "native",
+      "position": "after_section_1",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "P06-IN-02",
+      "page_type": "p06",
+      "format": "native",
+      "position": "after_section_2",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "P06-BOTTOM",
+      "page_type": "p06",
+      "format": "display",
+      "position": "bottom",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "P06-STICKY",
+      "page_type": "p06",
+      "format": "sticky",
+      "position": "viewport_bottom",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '20e02825cb5a473fe6d7b6834946c78e', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/20e02825cb5a473fe6d7b6834946c78e\"></script>"
+    },
+    {
+      "slot_key": "P07-TOP",
+      "page_type": "p07",
+      "format": "display",
+      "position": "top",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "P07-IN-01",
+      "page_type": "p07",
+      "format": "native",
+      "position": "after_section_1",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "P07-IN-02",
+      "page_type": "p07",
+      "format": "native",
+      "position": "after_section_2",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "P07-BOTTOM",
+      "page_type": "p07",
+      "format": "display",
+      "position": "bottom",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "P07-STICKY",
+      "page_type": "p07",
+      "format": "sticky",
+      "position": "viewport_bottom",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '20e02825cb5a473fe6d7b6834946c78e', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/20e02825cb5a473fe6d7b6834946c78e\"></script>"
+    },
+    {
+      "slot_key": "P01-SOCIAL",
+      "page_type": "p01",
+      "format": "social_bar",
+      "position": "overlay",
+      "enabled": true,
+      "code": "<script data-cfasync=\"false\" src=\"https://biomanos.org/14/867cd75f7ce7dd6889f222b5235c5d12\"></script>"
+    },
+    {
+      "slot_key": "P01-POP",
+      "page_type": "p01",
+      "format": "popunder",
+      "position": "interaction",
+      "enabled": true,
+      "code": ""
+    },
+    {
+      "slot_key": "P02-PUSH",
+      "page_type": "p02",
+      "format": "in_page_push",
+      "position": "after_section_2",
+      "enabled": true,
+      "code": ""
+    },
+    {
+      "slot_key": "INT-SESSION",
+      "page_type": "global",
+      "format": "interstitial",
+      "position": "next_part_navigation",
+      "enabled": true,
+      "code": ""
+    },
+    {
+      "slot_key": "H01-HERO",
+      "page_type": "home",
+      "format": "display",
+      "position": "after_hero",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "H02-LATEST",
+      "page_type": "home",
+      "format": "native",
+      "position": "after_latest",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "H03-CATEGORY",
+      "page_type": "home",
+      "format": "display",
+      "position": "after_categories",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "H04-POPULAR",
+      "page_type": "home",
+      "format": "native",
+      "position": "after_popular",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "H05-EDITOR",
+      "page_type": "home",
+      "format": "display",
+      "position": "after_editor",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "H06-AUTHOR",
+      "page_type": "home",
+      "format": "native",
+      "position": "after_authors",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "H07-FOOTER",
+      "page_type": "home",
+      "format": "display",
+      "position": "before_footer",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "H-STICKY",
+      "page_type": "home",
+      "format": "sticky",
+      "position": "viewport_bottom",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '20e02825cb5a473fe6d7b6834946c78e', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/20e02825cb5a473fe6d7b6834946c78e\"></script>"
+    },
+    {
+      "slot_key": "H-SOCIAL",
+      "page_type": "home",
+      "format": "social_bar",
+      "position": "overlay",
+      "enabled": true,
+      "code": "<script data-cfasync=\"false\" src=\"https://biomanos.org/14/867cd75f7ce7dd6889f222b5235c5d12\"></script>"
+    },
+    {
+      "slot_key": "L01-TOP",
+      "page_type": "listing",
+      "format": "display",
+      "position": "top",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "L02-FEED-01",
+      "page_type": "listing",
+      "format": "native",
+      "position": "after_card_4",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "L03-FEED-02",
+      "page_type": "listing",
+      "format": "native",
+      "position": "after_card_10",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "L04-BOTTOM",
+      "page_type": "listing",
+      "format": "display",
+      "position": "before_pagination",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "L-STICKY",
+      "page_type": "listing",
+      "format": "sticky",
+      "position": "viewport_bottom",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '20e02825cb5a473fe6d7b6834946c78e', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/20e02825cb5a473fe6d7b6834946c78e\"></script>"
+    },
+    {
+      "slot_key": "L-SOCIAL",
+      "page_type": "listing",
+      "format": "social_bar",
+      "position": "overlay",
+      "enabled": true,
+      "code": "<script data-cfasync=\"false\" src=\"https://biomanos.org/14/867cd75f7ce7dd6889f222b5235c5d12\"></script>"
+    },
+    {
+      "slot_key": "MP01-TOP",
+      "page_type": "meet",
+      "format": "display",
+      "position": "top",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "MP02-FEED-01",
+      "page_type": "meet",
+      "format": "native",
+      "position": "after_card_4",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "MP03-FEED-02",
+      "page_type": "meet",
+      "format": "native",
+      "position": "after_card_10",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "MP04-BOTTOM",
+      "page_type": "meet",
+      "format": "display",
+      "position": "before_pagination",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "MP05-STICKY",
+      "page_type": "meet",
+      "format": "sticky",
+      "position": "viewport_bottom",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '20e02825cb5a473fe6d7b6834946c78e', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/20e02825cb5a473fe6d7b6834946c78e\"></script>"
+    },
+    {
+      "slot_key": "MP06-SOCIAL",
+      "page_type": "meet",
+      "format": "social_bar",
+      "position": "overlay",
+      "enabled": true,
+      "code": "<script data-cfasync=\"false\" src=\"https://biomanos.org/14/867cd75f7ce7dd6889f222b5235c5d12\"></script>"
+    },
+    {
+      "slot_key": "CM01-TOP",
+      "page_type": "call",
+      "format": "display",
+      "position": "top",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "CM02-FEED-01",
+      "page_type": "call",
+      "format": "native",
+      "position": "after_card_4",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "CM03-FEED-02",
+      "page_type": "call",
+      "format": "native",
+      "position": "after_card_10",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://biomanos.org/21/03b9e97cfc85dbe69c6b24272e9e97cf\"></script> <div id=\"container-03b9e97cfc85dbe69c6b24272e9e97cf\"></div>"
+    },
+    {
+      "slot_key": "CM04-BOTTOM",
+      "page_type": "call",
+      "format": "display",
+      "position": "before_pagination",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '29bf72018c04427a3b444f22434880f4', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/29bf72018c04427a3b444f22434880f4\"></script>"
+    },
+    {
+      "slot_key": "CM05-STICKY",
+      "page_type": "call",
+      "format": "sticky",
+      "position": "viewport_bottom",
+      "enabled": true,
+      "code": "<script> atOptions = { 'key' : '20e02825cb5a473fe6d7b6834946c78e', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} }; </script> <script data-cfasync=\"false\" src=\"https://biomanos.org/22/20e02825cb5a473fe6d7b6834946c78e\"></script>"
+    },
+    {
+      "slot_key": "CM06-SOCIAL",
+      "page_type": "call",
+      "format": "social_bar",
+      "position": "overlay",
+      "enabled": true,
+      "code": "<script data-cfasync=\"false\" src=\"https://biomanos.org/14/867cd75f7ce7dd6889f222b5235c5d12\"></script>"
+    }
+  ],
+  "smartlink_buttons": [
+    {
+      "placement_id": "P01-SMART-01",
+      "button_label": "Premium Stories — Partner Offer",
+      "description": "Sponsored. Opens our partner’s website.",
+      "style_variant": "coral",
+      "link_slug": "smart-01",
+      "enabled": true
+    },
+    {
+      "placement_id": "P06-SMART-02",
+      "button_label": "Continue the Night — Partner Offer",
+      "description": "Sponsored. Opens our partner’s website.",
+      "style_variant": "outline",
+      "link_slug": "smart-02",
+      "enabled": true
+    },
+    {
+      "placement_id": "P07-SMART-03",
+      "button_label": "Meet Your Next Story — Partner Offer",
+      "description": "Sponsored. Opens our partner’s website.",
+      "style_variant": "dark",
+      "link_slug": "smart-03",
+      "enabled": true
+    }
+  ],
+  "links": [
+    {
+      "slug": "smart-01",
+      "destination_url": "https://apiguinee.org/4/2ca7f9dde573343fcae7a043969b3441",
+      "link_type": "story_smartlink"
+    },
+    {
+      "slug": "smart-02",
+      "destination_url": "https://apiguinee.org/4/2ca7f9dde573343fcae7a043969b3441",
+      "link_type": "story_smartlink"
+    },
+    {
+      "slug": "smart-03",
+      "destination_url": "https://apiguinee.org/4/2ca7f9dde573343fcae7a043969b3441",
+      "link_type": "story_smartlink"
+    },
+    {
+      "slug": "meet-demo-1",
+      "destination_url": "https://example.com/meet-demo-1",
+      "link_type": "meet_profile"
+    },
+    {
+      "slug": "meet-demo-2",
+      "destination_url": "https://example.com/meet-demo-2",
+      "link_type": "meet_profile"
+    },
+    {
+      "slug": "meet-demo-3",
+      "destination_url": "https://example.com/meet-demo-3",
+      "link_type": "meet_profile"
+    },
+    {
+      "slug": "meet-demo-4",
+      "destination_url": "https://example.com/meet-demo-4",
+      "link_type": "meet_profile"
+    },
+    {
+      "slug": "meet-demo-5",
+      "destination_url": "https://example.com/meet-demo-5",
+      "link_type": "meet_profile"
+    },
+    {
+      "slug": "meet-demo-6",
+      "destination_url": "https://example.com/meet-demo-6",
+      "link_type": "meet_profile"
+    },
+    {
+      "slug": "meet-demo-7",
+      "destination_url": "https://example.com/meet-demo-7",
+      "link_type": "meet_profile"
+    },
+    {
+      "slug": "meet-demo-8",
+      "destination_url": "https://example.com/meet-demo-8",
+      "link_type": "meet_profile"
+    },
+    {
+      "slug": "call-demo-1-video",
+      "destination_url": "https://example.com/call-demo-1-video",
+      "link_type": "call_video"
+    },
+    {
+      "slug": "call-demo-1-voice",
+      "destination_url": "https://example.com/call-demo-1-voice",
+      "link_type": "call_voice"
+    },
+    {
+      "slug": "call-demo-1-message",
+      "destination_url": "https://example.com/call-demo-1-message",
+      "link_type": "call_message"
+    },
+    {
+      "slug": "call-demo-2-video",
+      "destination_url": "https://example.com/call-demo-2-video",
+      "link_type": "call_video"
+    },
+    {
+      "slug": "call-demo-2-voice",
+      "destination_url": "https://example.com/call-demo-2-voice",
+      "link_type": "call_voice"
+    },
+    {
+      "slug": "call-demo-2-message",
+      "destination_url": "https://example.com/call-demo-2-message",
+      "link_type": "call_message"
+    },
+    {
+      "slug": "call-demo-3-video",
+      "destination_url": "https://example.com/call-demo-3-video",
+      "link_type": "call_video"
+    },
+    {
+      "slug": "call-demo-3-voice",
+      "destination_url": "https://example.com/call-demo-3-voice",
+      "link_type": "call_voice"
+    },
+    {
+      "slug": "call-demo-3-message",
+      "destination_url": "https://example.com/call-demo-3-message",
+      "link_type": "call_message"
+    },
+    {
+      "slug": "call-demo-4-video",
+      "destination_url": "https://example.com/call-demo-4-video",
+      "link_type": "call_video"
+    },
+    {
+      "slug": "call-demo-4-voice",
+      "destination_url": "https://example.com/call-demo-4-voice",
+      "link_type": "call_voice"
+    },
+    {
+      "slug": "call-demo-4-message",
+      "destination_url": "https://example.com/call-demo-4-message",
+      "link_type": "call_message"
+    },
+    {
+      "slug": "call-demo-5-video",
+      "destination_url": "https://example.com/call-demo-5-video",
+      "link_type": "call_video"
+    },
+    {
+      "slug": "call-demo-5-voice",
+      "destination_url": "https://example.com/call-demo-5-voice",
+      "link_type": "call_voice"
+    },
+    {
+      "slug": "call-demo-5-message",
+      "destination_url": "https://example.com/call-demo-5-message",
+      "link_type": "call_message"
+    },
+    {
+      "slug": "call-demo-6-video",
+      "destination_url": "https://example.com/call-demo-6-video",
+      "link_type": "call_video"
+    },
+    {
+      "slug": "call-demo-6-voice",
+      "destination_url": "https://example.com/call-demo-6-voice",
+      "link_type": "call_voice"
+    },
+    {
+      "slug": "call-demo-6-message",
+      "destination_url": "https://example.com/call-demo-6-message",
+      "link_type": "call_message"
+    }
+  ]
+}

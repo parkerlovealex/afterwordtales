@@ -1,0 +1,212 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "node build.mjs",
+  "headers": [
+    {
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self' https: data: blob:; script-src 'self' https: 'unsafe-inline' 'unsafe-eval'; style-src 'self' https: 'unsafe-inline'; img-src 'self' https: data: blob:; font-src 'self' https: data:; frame-src https:; connect-src 'self' https: wss:; media-src https: data: blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        }
+      ],
+      "source": "/(.*)"
+    },
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ],
+      "source": "/assets/(.*)"
+    },
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, immutable"
+        }
+      ],
+      "source": "/favicon.(svg|ico)"
+    },
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ],
+      "source": "/go/(.*)"
+    }
+  ],
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/go/smart-01",
+      "destination": "https://apiguinee.org/4/2ca7f9dde573343fcae7a043969b3441",
+      "permanent": false
+    },
+    {
+      "source": "/go/smart-02",
+      "destination": "https://apiguinee.org/4/2ca7f9dde573343fcae7a043969b3441",
+      "permanent": false
+    },
+    {
+      "source": "/go/smart-03",
+      "destination": "https://apiguinee.org/4/2ca7f9dde573343fcae7a043969b3441",
+      "permanent": false
+    },
+    {
+      "source": "/go/meet-demo-1",
+      "destination": "https://example.com/meet-demo-1",
+      "permanent": false
+    },
+    {
+      "source": "/go/meet-demo-2",
+      "destination": "https://example.com/meet-demo-2",
+      "permanent": false
+    },
+    {
+      "source": "/go/meet-demo-3",
+      "destination": "https://example.com/meet-demo-3",
+      "permanent": false
+    },
+    {
+      "source": "/go/meet-demo-4",
+      "destination": "https://example.com/meet-demo-4",
+      "permanent": false
+    },
+    {
+      "source": "/go/meet-demo-5",
+      "destination": "https://example.com/meet-demo-5",
+      "permanent": false
+    },
+    {
+      "source": "/go/meet-demo-6",
+      "destination": "https://example.com/meet-demo-6",
+      "permanent": false
+    },
+    {
+      "source": "/go/meet-demo-7",
+      "destination": "https://example.com/meet-demo-7",
+      "permanent": false
+    },
+    {
+      "source": "/go/meet-demo-8",
+      "destination": "https://example.com/meet-demo-8",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-1-video",
+      "destination": "https://example.com/call-demo-1-video",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-1-voice",
+      "destination": "https://example.com/call-demo-1-voice",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-1-message",
+      "destination": "https://example.com/call-demo-1-message",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-2-video",
+      "destination": "https://example.com/call-demo-2-video",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-2-voice",
+      "destination": "https://example.com/call-demo-2-voice",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-2-message",
+      "destination": "https://example.com/call-demo-2-message",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-3-video",
+      "destination": "https://example.com/call-demo-3-video",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-3-voice",
+      "destination": "https://example.com/call-demo-3-voice",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-3-message",
+      "destination": "https://example.com/call-demo-3-message",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-4-video",
+      "destination": "https://example.com/call-demo-4-video",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-4-voice",
+      "destination": "https://example.com/call-demo-4-voice",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-4-message",
+      "destination": "https://example.com/call-demo-4-message",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-5-video",
+      "destination": "https://example.com/call-demo-5-video",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-5-voice",
+      "destination": "https://example.com/call-demo-5-voice",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-5-message",
+      "destination": "https://example.com/call-demo-5-message",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-6-video",
+      "destination": "https://example.com/call-demo-6-video",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-6-voice",
+      "destination": "https://example.com/call-demo-6-voice",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-6-message",
+      "destination": "https://example.com/call-demo-6-message",
+      "permanent": false
+    },
+    {
+      "destination": "/story/:slug/",
+      "permanent": false,
+      "source": "/story/:slug/part-1"
+    }
+  ],
+  "trailingSlash": true
+}

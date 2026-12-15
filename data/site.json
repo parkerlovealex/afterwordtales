@@ -1,0 +1,72 @@
+{
+  "config": {
+    "site_name": "AFTERWORD",
+    "tagline": "Some stories never really end.",
+    "age_gate_title": "A quieter place for grown-up stories",
+    "age_gate_copy": "This website contains adult-oriented fictional content and is intended exclusively for adults aged 18 or older."
+  },
+  "categories": [
+    {
+      "name": "Contemporary Romance",
+      "slug": "contemporary-romance",
+      "description": "Modern love, desire and second chances.",
+      "sort_order": 0
+    },
+    {
+      "name": "Romantic Suspense",
+      "slug": "romantic-suspense",
+      "description": "Attraction with a thread of danger.",
+      "sort_order": 1
+    },
+    {
+      "name": "Mystery & Desire",
+      "slug": "mystery-desire",
+      "description": "Secrets first. Answers later.",
+      "sort_order": 2
+    },
+    {
+      "name": "Gothic Fiction",
+      "slug": "gothic-fiction",
+      "description": "Old houses, long shadows, slow longing.",
+      "sort_order": 3
+    },
+    {
+      "name": "Psychological Fiction",
+      "slug": "psychological-fiction",
+      "description": "The mind is the most intimate room.",
+      "sort_order": 4
+    },
+    {
+      "name": "Historical Romance",
+      "slug": "historical-romance",
+      "description": "Love letters from other centuries.",
+      "sort_order": 5
+    },
+    {
+      "name": "Relationship Drama",
+      "slug": "relationship-drama",
+      "description": "Real people, complicated hearts.",
+      "sort_order": 6
+    },
+    {
+      "name": "LGBTQ+ Adult Fiction",
+      "slug": "lgbtq-fiction",
+      "description": "Every kind of love, told well.",
+      "sort_order": 7
+    }
+  ],
+  "stories": [
+    {
+      "slug": "the-hours-between-us",
+      "file": "content/the-hours-between-us.md",
+      "featured": true,
+      "published_order": 2
+    },
+    {
+      "slug": "letters-never-sent",
+      "file": "content/letters-never-sent.md",
+      "featured": false,
+      "published_order": 1
+    }
+  ]
+}
