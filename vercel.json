@@ -63,7 +63,17 @@
       "permanent": false
     },
     {
+      "source": "/go/smart-01/",
+      "destination": "https://apiguinee.org/4/2ca7f9dde573343fcae7a043969b3441",
+      "permanent": false
+    },
+    {
       "source": "/go/smart-02",
+      "destination": "https://apiguinee.org/4/2ca7f9dde573343fcae7a043969b3441",
+      "permanent": false
+    },
+    {
+      "source": "/go/smart-02/",
       "destination": "https://apiguinee.org/4/2ca7f9dde573343fcae7a043969b3441",
       "permanent": false
     },
@@ -73,7 +83,17 @@
       "permanent": false
     },
     {
+      "source": "/go/smart-03/",
+      "destination": "https://apiguinee.org/4/2ca7f9dde573343fcae7a043969b3441",
+      "permanent": false
+    },
+    {
       "source": "/go/meet-demo-1",
+      "destination": "https://example.com/meet-demo-1",
+      "permanent": false
+    },
+    {
+      "source": "/go/meet-demo-1/",
       "destination": "https://example.com/meet-demo-1",
       "permanent": false
     },
@@ -83,7 +103,17 @@
       "permanent": false
     },
     {
+      "source": "/go/meet-demo-2/",
+      "destination": "https://example.com/meet-demo-2",
+      "permanent": false
+    },
+    {
       "source": "/go/meet-demo-3",
+      "destination": "https://example.com/meet-demo-3",
+      "permanent": false
+    },
+    {
+      "source": "/go/meet-demo-3/",
       "destination": "https://example.com/meet-demo-3",
       "permanent": false
     },
@@ -93,7 +123,17 @@
       "permanent": false
     },
     {
+      "source": "/go/meet-demo-4/",
+      "destination": "https://example.com/meet-demo-4",
+      "permanent": false
+    },
+    {
       "source": "/go/meet-demo-5",
+      "destination": "https://example.com/meet-demo-5",
+      "permanent": false
+    },
+    {
+      "source": "/go/meet-demo-5/",
       "destination": "https://example.com/meet-demo-5",
       "permanent": false
     },
@@ -103,7 +143,17 @@
       "permanent": false
     },
     {
+      "source": "/go/meet-demo-6/",
+      "destination": "https://example.com/meet-demo-6",
+      "permanent": false
+    },
+    {
       "source": "/go/meet-demo-7",
+      "destination": "https://example.com/meet-demo-7",
+      "permanent": false
+    },
+    {
+      "source": "/go/meet-demo-7/",
       "destination": "https://example.com/meet-demo-7",
       "permanent": false
     },
@@ -113,7 +163,17 @@
       "permanent": false
     },
     {
+      "source": "/go/meet-demo-8/",
+      "destination": "https://example.com/meet-demo-8",
+      "permanent": false
+    },
+    {
       "source": "/go/call-demo-1-video",
+      "destination": "https://example.com/call-demo-1-video",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-1-video/",
       "destination": "https://example.com/call-demo-1-video",
       "permanent": false
     },
@@ -123,7 +183,17 @@
       "permanent": false
     },
     {
+      "source": "/go/call-demo-1-voice/",
+      "destination": "https://example.com/call-demo-1-voice",
+      "permanent": false
+    },
+    {
       "source": "/go/call-demo-1-message",
+      "destination": "https://example.com/call-demo-1-message",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-1-message/",
       "destination": "https://example.com/call-demo-1-message",
       "permanent": false
     },
@@ -133,7 +203,17 @@
       "permanent": false
     },
     {
+      "source": "/go/call-demo-2-video/",
+      "destination": "https://example.com/call-demo-2-video",
+      "permanent": false
+    },
+    {
       "source": "/go/call-demo-2-voice",
+      "destination": "https://example.com/call-demo-2-voice",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-2-voice/",
       "destination": "https://example.com/call-demo-2-voice",
       "permanent": false
     },
@@ -143,7 +223,17 @@
       "permanent": false
     },
     {
+      "source": "/go/call-demo-2-message/",
+      "destination": "https://example.com/call-demo-2-message",
+      "permanent": false
+    },
+    {
       "source": "/go/call-demo-3-video",
+      "destination": "https://example.com/call-demo-3-video",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-3-video/",
       "destination": "https://example.com/call-demo-3-video",
       "permanent": false
     },
@@ -153,7 +243,17 @@
       "permanent": false
     },
     {
+      "source": "/go/call-demo-3-voice/",
+      "destination": "https://example.com/call-demo-3-voice",
+      "permanent": false
+    },
+    {
       "source": "/go/call-demo-3-message",
+      "destination": "https://example.com/call-demo-3-message",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-3-message/",
       "destination": "https://example.com/call-demo-3-message",
       "permanent": false
     },
@@ -163,7 +263,17 @@
       "permanent": false
     },
     {
+      "source": "/go/call-demo-4-video/",
+      "destination": "https://example.com/call-demo-4-video",
+      "permanent": false
+    },
+    {
       "source": "/go/call-demo-4-voice",
+      "destination": "https://example.com/call-demo-4-voice",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-4-voice/",
       "destination": "https://example.com/call-demo-4-voice",
       "permanent": false
     },
@@ -173,7 +283,17 @@
       "permanent": false
     },
     {
+      "source": "/go/call-demo-4-message/",
+      "destination": "https://example.com/call-demo-4-message",
+      "permanent": false
+    },
+    {
       "source": "/go/call-demo-5-video",
+      "destination": "https://example.com/call-demo-5-video",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-5-video/",
       "destination": "https://example.com/call-demo-5-video",
       "permanent": false
     },
@@ -183,7 +303,17 @@
       "permanent": false
     },
     {
+      "source": "/go/call-demo-5-voice/",
+      "destination": "https://example.com/call-demo-5-voice",
+      "permanent": false
+    },
+    {
       "source": "/go/call-demo-5-message",
+      "destination": "https://example.com/call-demo-5-message",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-5-message/",
       "destination": "https://example.com/call-demo-5-message",
       "permanent": false
     },
@@ -193,12 +323,27 @@
       "permanent": false
     },
     {
+      "source": "/go/call-demo-6-video/",
+      "destination": "https://example.com/call-demo-6-video",
+      "permanent": false
+    },
+    {
       "source": "/go/call-demo-6-voice",
       "destination": "https://example.com/call-demo-6-voice",
       "permanent": false
     },
     {
+      "source": "/go/call-demo-6-voice/",
+      "destination": "https://example.com/call-demo-6-voice",
+      "permanent": false
+    },
+    {
       "source": "/go/call-demo-6-message",
+      "destination": "https://example.com/call-demo-6-message",
+      "permanent": false
+    },
+    {
+      "source": "/go/call-demo-6-message/",
       "destination": "https://example.com/call-demo-6-message",
       "permanent": false
     },

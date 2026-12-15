@@ -132,9 +132,12 @@ write('51ccd9502d035bffcc4a.txt', '51ccd9502d035bffcc4a157dc0b065c25e4328eb');
 const vercelPath = join(ROOT, 'vercel.json');
 if (existsSync(vercelPath)) {
   const vercel = JSON.parse(readFileSync(vercelPath, 'utf8'));
-  const goRedirects = ads.links.map((l) => ({
-    source: `/go/${l.slug}`, destination: l.destination_url, permanent: false,
-  }));
+  // Both slash variants: trailingSlash:true rewrites /go/x to /go/x/ before
+  // redirect matching, so the slash form must exist or sponsored links 404.
+  const goRedirects = ads.links.flatMap((l) => [
+    { source: `/go/${l.slug}`, destination: l.destination_url, permanent: false },
+    { source: `/go/${l.slug}/`, destination: l.destination_url, permanent: false },
+  ]);
   const other = (vercel.redirects || []).filter((r) => !r.source.startsWith('/go/'));
   const next = { ...vercel, redirects: [...goRedirects, ...other] };
   const serialized = JSON.stringify(next, null, 2) + '\n';
